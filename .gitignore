@@ -1,0 +1,47 @@
+﻿# Gradle and generated files
+.gradle/
+build/
+**/build/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Virtual machines and disk images
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.vmx
+*.vmsd
+*.vmsn
+*.nvram
+*.vmem
+*.vmsw
+*.iso
+*.lck/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
